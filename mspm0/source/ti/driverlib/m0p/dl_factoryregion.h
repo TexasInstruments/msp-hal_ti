@@ -146,7 +146,7 @@ __STATIC_INLINE uint16_t DL_FactoryRegion_getMAINFlashSize(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -177,7 +177,7 @@ __STATIC_INLINE uint16_t DL_FactoryRegion_getSRAMFlashSize(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -211,7 +211,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getDATAFlashSize(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -246,7 +246,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getNumBanks(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -284,7 +284,7 @@ __STATIC_INLINE uint32_t DL_FactoryRegion_getTraceID(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -314,7 +314,7 @@ __STATIC_INLINE uint16_t DL_FactoryRegion_getManufacturerCode(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -349,7 +349,7 @@ __STATIC_INLINE uint16_t DL_FactoryRegion_getPartNumber(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -384,7 +384,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getVersion(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -419,7 +419,7 @@ __STATIC_INLINE uint16_t DL_FactoryRegion_getUserIDPart(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -453,7 +453,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getUserIDVariant(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -493,7 +493,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getUserIDMinorRev(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -532,7 +532,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getUserIDMajorRev(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -567,7 +567,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinUARTRXDPad(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -602,7 +602,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinUARTRXDFunction(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -638,7 +638,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinUARTTXDPad(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -672,7 +672,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinUARTTXDFunction(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -708,7 +708,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinI2CSDAPad(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -743,7 +743,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinI2CSDAFunction(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -779,7 +779,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinI2CSCLPad(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -814,7 +814,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinI2CSCLFunction(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -850,7 +850,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinInvokeGPIOLevel(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -888,7 +888,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinInvokeGPIOPin(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -925,7 +925,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinInvokeGPIOModule(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -963,7 +963,7 @@ __STATIC_INLINE uint8_t DL_FactoryRegion_getBSLPinInvokeGPIOModulePad(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -1005,7 +1005,7 @@ __STATIC_INLINE uint32_t DL_FactoryRegion_getTemperatureVoltage(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
 #ifdef __MSPM0GX51X_TRIM_CACHE__
@@ -1042,7 +1042,7 @@ __STATIC_INLINE uint32_t DL_FactoryRegion_getBOOTCRCData(void)
 {
     /* Save CPUSS state and then disable the cache before TRIM access */
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
     uint32_t BOOTCRCData =

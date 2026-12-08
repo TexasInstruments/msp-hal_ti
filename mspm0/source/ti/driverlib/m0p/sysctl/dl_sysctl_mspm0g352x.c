@@ -74,7 +74,7 @@ void DL_SYSCTL_configSYSPLL(const DL_SYSCTL_SYSPLLConfig *config)
 
     // save CPUSS CTL state and disable the cache
     uint32_t ctlTemp = DL_CORE_getInstructionConfig();
-    DL_CORE_configInstruction(DL_CORE_PREFETCH_ENABLED, DL_CORE_CACHE_DISABLED,
+    DL_CORE_configInstruction(DL_CORE_PREFETCH_DISABLED, DL_CORE_CACHE_DISABLED,
         DL_CORE_LITERAL_CACHE_ENABLED);
 
     // populate SYSPLLPARAM0/1 tuning registers from flash, based on input freq
