@@ -192,7 +192,24 @@ __STATIC_INLINE uint32_t DL_CORE_getRevision(void)
  */
 __STATIC_INLINE void DL_CORE_configInstruction(uint32_t icache, uint32_t prefetch, uint32_t litCache)
 {
-    CPUSS->CTL = (icache | prefetch | litCache);
+    uint32_t ctl = (icache | prefetch | litCache);
+
+    CPUSS->CTL = ctl;
+
+    /*
+     * CPU_ERR_02: disabling the cache/prefetch does not take effect while a
+     * flash access is pending. If either is being disabled, issue an access
+     * to SHUTDNSTORE (not flash) so the disable completes. The current value
+     * is written back so any user data in shutdown storage is preserved.
+     *
+     * The combined register value is checked because callers do not always
+     * pass the icache/prefetch arguments in the order named above.
+     */
+    if ((ctl & (CPUSS_CTL_ICACHE_MASK | CPUSS_CTL_PREFETCH_MASK)) !=
+        (CPUSS_CTL_ICACHE_MASK | CPUSS_CTL_PREFETCH_MASK)) {
+        SYSCTL->SOCLOCK.SHUTDNSTORE0 = SYSCTL->SOCLOCK.SHUTDNSTORE0;
+        __DSB();
+    }
 }
 
 /**
